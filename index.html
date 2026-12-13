@@ -21,8 +21,9 @@
 
     <div id="output"></div>
 
-    <script>
-      const BASE_SERVINGS = 4;
+    <script type="module">
+import { scaleAmount } from "./src/calc.js";
+
       const recipe = [
         { name: "flour",  amount: 2,    unit: "cups" },
         { name: "sugar",  amount: 0.75, unit: "cups" },
@@ -30,9 +31,6 @@
         { name: "eggs",   amount: 3,    unit: "" }
       ];
 
-      function scaleAmount(amount, servings) {
-        return (amount * servings) / BASE_SERVINGS;
-      }
 
       function formatAmount(n) {
         return Number.isInteger(n) ? String(n) : n.toFixed(2);
@@ -48,7 +46,8 @@
         const out = document.querySelector("#output");
         out.textContent = recipe
           .map(function (item) { return formatLine(item, servings); })
-          .join("\n");
+          .join("
+");
         out.style.whiteSpace = "pre-line";
       }
 
