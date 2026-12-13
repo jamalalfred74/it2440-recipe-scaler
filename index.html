@@ -21,29 +21,6 @@
 
     <div id="output"></div>
 
-    <script type="module">
-import recipe from "./src/recipes.js";
-
-import { formatLine } from "./src/formatting.js";
-
-import { scaleAmount } from "./src/calc.js";
-
-
-
-
-      function render(servings) {
-        const out = document.querySelector("#output");
-        out.textContent = recipe
-          .map(function (item) { return formatLine(item, servings); })
-          .join("
-");
-        out.style.whiteSpace = "pre-line";
-      }
-
-      document.querySelector("#scaleBtn").addEventListener("click", function () {
-        const servings = Number(document.querySelector("#servings").value);
-        render(servings);
-      });
-    </script>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>
