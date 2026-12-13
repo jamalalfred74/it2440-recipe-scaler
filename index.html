@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Recipe Scaler</title>
+    <style>
+      body { font-family: sans-serif; max-width: 42rem; margin: 2rem auto; line-height: 1.6; }
+      label { display: block; margin: 1rem 0 0.25rem; font-weight: bold; }
+      input { padding: 0.4rem; width: 6rem; }
+      #output { margin-top: 1.5rem; padding: 1rem; background: #f4f4f4; border-radius: 6px; }
+      .err { color: #b00020; font-weight: bold; }
+    </style>
+  </head>
+  <body>
+    <h1>Recipe Scaler</h1>
+    <p>Original recipe serves <strong>4</strong>.</p>
+
+    <label for="servings">Scale to how many servings?</label>
+    <input id="servings" type="number" value="4" min="1" />
+    <button id="scaleBtn">Scale it</button>
+
+    <div id="output"></div>
+
+    <script>
+      const BASE_SERVINGS = 4;
+      const recipe = [
+        { name: "flour",  amount: 2,    unit: "cups" },
+        { name: "sugar",  amount: 0.75, unit: "cups" },
+        { name: "butter", amount: 0.5,  unit: "cups" },
+        { name: "eggs",   amount: 3,    unit: "" }
+      ];
+
+      function scaleAmount(amount, servings) {
+        return (amount * servings) / BASE_SERVINGS;
+      }
+
+      function formatAmount(n) {
+        return Number.isInteger(n) ? String(n) : n.toFixed(2);
+      }
+
+      function formatLine(ingredient, servings) {
+        const scaled = scaleAmount(ingredient.amount, servings);
+        const unit = ingredient.unit ? " " + ingredient.unit : "";
+        return formatAmount(scaled) + unit + " " + ingredient.name;
+      }
+
+      function render(servings) {
+        const out = document.querySelector("#output");
+        out.textContent = recipe
+          .map(function (item) { return formatLine(item, servings); })
+          .join("\n");
+        out.style.whiteSpace = "pre-line";
+      }
+
+      document.querySelector("#scaleBtn").addEventListener("click", function () {
+        const servings = Number(document.querySelector("#servings").value);
+        render(servings);
+      });
+    </script>
+  </body>
+</html>
