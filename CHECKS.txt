@@ -16,3 +16,5 @@ This uses the Recipe Scaler from the Coding Lesson. The assignment page calls fo
 The saved first-commit page was compared in the browser after refactoring; an initial browser run before refactoring was not recorded.
 Chrome logged a message-channel error during testing; its source was not confirmed. No failed app interactions were observed.
 Repository URL: https://github.com/jamalalfred74/it2440-recipe-scaler
+
+Publication verified: the public default branch is main; its commit and the feature/validation branch matched the local project.
