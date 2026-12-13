@@ -1,0 +1,18 @@
+Checks completed
+
+Served over HTTP and opened in Chrome.
+At 4 servings: 2 cups flour, 0.75 cups sugar, 0.50 cups butter, 3 eggs.
+At 8 servings: 4 cups flour, 1.50 cups sugar, 1 cups butter, 6 eggs.
+Compared the 4-serving output with the first-commit single-file version: it matched.
+Zero and a blank serving count showed an error with the err class.
+Entering 4 after the error restored the expected output and removed the err class.
+Node calculation suite: 4 tests passed, 0 failed.
+Calculation and formatting modules have no page code.
+Five modules, named and default exports, and a merged feature/validation branch are present.
+
+Limits
+
+This uses the Recipe Scaler from the Coding Lesson. The assignment page calls for an Expense Tracker; acceptance of this alternative is not confirmed.
+The saved first-commit page was compared in the browser after refactoring; an initial browser run before refactoring was not recorded.
+Chrome logged a message-channel error during testing; its source was not confirmed. No failed app interactions were observed.
+GitHub publishing is pending browser sign-in. Do not treat a proposed repository name as a published URL.
