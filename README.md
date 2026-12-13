@@ -32,4 +32,4 @@ At four servings, the page should show 2 cups flour, 0.75 cups sugar, 0.50 cups 
 
 ## Repository
 
-https://github.com/Jah-Fyahh/it2440-recipe-scaler
+https://github.com/jamalalfred74/it2440-recipe-scaler
