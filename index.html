@@ -22,16 +22,13 @@
     <div id="output"></div>
 
     <script type="module">
+import recipe from "./src/recipes.js";
+
 import { formatLine } from "./src/formatting.js";
 
 import { scaleAmount } from "./src/calc.js";
 
-      const recipe = [
-        { name: "flour",  amount: 2,    unit: "cups" },
-        { name: "sugar",  amount: 0.75, unit: "cups" },
-        { name: "butter", amount: 0.5,  unit: "cups" },
-        { name: "eggs",   amount: 3,    unit: "" }
-      ];
+
 
 
       function render(servings) {
