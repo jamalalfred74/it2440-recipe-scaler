@@ -1,9 +1,7 @@
 import { formatLine } from "./formatting.js";
-export function render(recipe, servings) {
-        const out = document.querySelector("#output");
-        out.textContent = recipe
-          .map(function (item) { return formatLine(item, servings); })
-          .join("\n");
-        out.style.whiteSpace = "pre-line";
-      }
 
+export function render(recipe, servings) {
+  const output = document.querySelector("#output");
+  output.textContent = recipe.map(item => formatLine(item, servings)).join("\n");
+  output.style.whiteSpace = "pre-line";
+}
