@@ -29,3 +29,7 @@ The `feature/validation` branch adds checks for invalid serving counts and shows
 ## Quick check
 
 At four servings, the page should show 2 cups flour, 0.75 cups sugar, 0.50 cups butter, and 3 eggs. At eight servings, it should show 4 cups flour, 1.50 cups sugar, 1 cups butter, and 6 eggs. Try zero or a blank value; a red message should appear. Enter four again to return to the normal output. The simple unit wording is kept from the lesson.
+
+## Repository
+
+https://github.com/Jah-Fyahh/it2440-recipe-scaler
