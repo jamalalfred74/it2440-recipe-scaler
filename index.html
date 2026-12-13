@@ -22,6 +22,8 @@
     <div id="output"></div>
 
     <script type="module">
+import { formatLine } from "./src/formatting.js";
+
 import { scaleAmount } from "./src/calc.js";
 
       const recipe = [
@@ -31,16 +33,6 @@ import { scaleAmount } from "./src/calc.js";
         { name: "eggs",   amount: 3,    unit: "" }
       ];
 
-
-      function formatAmount(n) {
-        return Number.isInteger(n) ? String(n) : n.toFixed(2);
-      }
-
-      function formatLine(ingredient, servings) {
-        const scaled = scaleAmount(ingredient.amount, servings);
-        const unit = ingredient.unit ? " " + ingredient.unit : "";
-        return formatAmount(scaled) + unit + " " + ingredient.name;
-      }
 
       function render(servings) {
         const out = document.querySelector("#output");
